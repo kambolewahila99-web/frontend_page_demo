@@ -6,7 +6,7 @@
     --light-bg: #fff;
     --light-text-color: #000;
     --dark-bg: #000;
-    --dark-text-color: #333;
+    --dark-text-color: #ffffff;
     --accent-color-1: orange;
     --accent-color-2: green;
     --accent-color-3: purple;
@@ -16,8 +16,8 @@
     :root {
         --light-bg: #000;
         --light-text-color: #fff;
-        --dark-bg: #fff;
-        --dark-text-color: #ccc;
+        --dark-bg: #ffffff;
+        --dark-text-color: #000000;
     }
 }
 
@@ -98,7 +98,7 @@ body {
 
 .menu a:hover {
     background-color: var(--accent-color-3);
-    color: var(--dark-text-color);
+    color: var(--light-text-color);
     transform: translateY(-3px);
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
@@ -170,6 +170,28 @@ body {
     background: var(--vibe-color);
     transform: scale(1.05);
     box-shadow: 0 0 30px var(--vibe-color);
+}
+
+.site-footer {
+    /* Layout */
+    margin-top: auto; /* Pushes footer to the bottom of the viewport */
+    padding: 4rem 2rem;
+    
+    /* Theming with variables */
+    background-color: var(--footer-bg, #1a1a1a);
+    color: var(--light-text-color);
+    border-top: 1px solid var(--dark-text-color);
+    font-family: inherit;
+}
+
+.footer-container {
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.3rem;
+    margin: 0 auto;
+    width: 100%;
 }
 
 @media screen and (max-width: 769px) {
